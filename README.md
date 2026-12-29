@@ -1,13 +1,18 @@
+<p align="center">
+  <a href="https://www.linkedin.com/in/arjun-sridhar-6466751b7/"><img src="assets/linkedin-card.png" width="560" alt="LinkedIn business card: Arjun Sridhar, Junior Software Engineer, Agile Labs"/></a>
+  <br/>
+  <sub>Click the card to connect on LinkedIn</sub>
+</p>
+
 # 💫 About Me:
-💼 I’m a **Developer at Agile Labs**, where I work across two products:  
-🛜 **Connectum**: a new enterprise platform, where I do **full-stack development** and **CI/CD**. This work is under NDA, so I can’t share product details or code, but I’m happy to talk about the engineering practices behind it: end-to-end feature delivery from UI through to API and database, and automated build, test and release pipelines.  
-🧩 **Axpert**: a US-patented low-code / RAD platform, where I build enterprise dashboards, forms, an AI analytics chat interface and marketing UI. Screenshots and skills are in [axpert-showcase](https://github.com/smooth-glitch/axpert-showcase) and [AXI-AI-showcase](https://github.com/smooth-glitch/AXI-AI-showcase) (the source is proprietary).  
-🛠️ On the side I build things like **Ember** (a real-time chat app with an Erlang/OTP backend and a native SwiftUI client), **CineCircle** and **Spawn Point** (see below).  
+💼 I’m a **Junior Software Engineer at Agile Labs**.  
+🛜 I work on **Connectum**, where I take care of infrastructure and deployments. It’s under NDA, so I can’t share details.  
+🧩 I also work on **Axpert**, a US-patented low-code / RAD platform, building enterprise dashboards, forms, an AI analytics chat interface and marketing UI. Screenshots and skills are in [axpert-showcase](https://github.com/smooth-glitch/axpert-showcase) and [AXI-AI-showcase](https://github.com/smooth-glitch/AXI-AI-showcase) (the source is proprietary).  
+🛠️ On the side I build things like **Ember**, **CineCircle** and **Spawn Point** (see below).  
 🔭 I also developed **HireSphere**, a full-stack recruitment and job management platform built with **Next.js 15**, **TypeScript**, and **PostgreSQL**, featuring real-time search and dynamic filtering.  
 👯 I’m looking to collaborate on projects across **web development**, **AI**, and **data science**, combining intelligent automation with scalable backend systems.  
-🤝 I’m seeking opportunities to deepen my expertise in **backend engineering**, **machine learning pipelines**, and **data-driven product development**.  
-🌱 I’m currently enhancing my skills in **Data Structures & Algorithms**, **Python for ML**, and **MLOps fundamentals**, while preparing for upcoming **software and data engineering interviews**.  
-💬 Ask me about anything related to **backend architecture**, **API development**, **data processing**, or **machine learning integration**.  
+🌱 I’m currently strengthening my skills in **Data Structures & Algorithms**, **Python for ML**, and **MLOps fundamentals**.  
+💬 Ask me about anything related to **backend development**, **API development**, **infrastructure**, or **machine learning integration**.  
 ⚡ Fun fact: I’m pursuing **Computer Systems Engineering** at **Queen Mary University of London**, blending software engineering with data analytics and AI systems.  
 🦊 I have **1 year of industry experience** as a **Backend Development Engineer** at **Furious Fox Ltd**, and  
 🌌 previously interned as a **Software Engineering Intern** at **Mind (East London Charity)**, contributing to impactful software and AI-driven community tech projects.  
@@ -86,7 +91,7 @@ Here are some of my featured works 👇
 
 | Project | Description | Link |
 |----------|--------------|------|
-| **🔒 Connectum** | New enterprise platform at Agile Labs, under NDA. My role: full-stack development and CI/CD. No code or screenshots published. | *Private* |
+| **🔒 Connectum** | Enterprise platform at Agile Labs, under NDA. I work on it and take care of infrastructure and deployments. | *Private* |
 | **🧩 Axpert (Agile Labs)** | Frontend work on a low-code enterprise platform: dashboards, forms, access-rights UIs and an AI analytics chat. Screenshots and skills only. | [View Showcase](https://github.com/smooth-glitch/axpert-showcase) · [AXI AI](https://github.com/smooth-glitch/AXI-AI-showcase) |
 | **🔥 Ember** | A WhatsApp-class chat app built from scratch: hand-rolled **Erlang/OTP** real-time backend, native **SwiftUI** iOS app and an installable web app. | [View Repo](https://github.com/smooth-glitch/ember-chat) |
 | **🎬 CineCircle** | Collaborative movie and TV discovery with shared pools, real-time syncing and user preferences, built with **Next.js** and **TypeScript**. | [View Repo](https://github.com/smooth-glitch/cinecircle-nextjs) |
@@ -100,13 +105,12 @@ Here are some of my featured works 👇
 | **🎨 PixelForge** | A Java-based desktop **image processing suite** supporting advanced operations like convolution filters, histogram equalization, color transformations, and automated thresholding — ideal for image analysis experimentation. | [View Repo](https://github.com/smooth-glitch/PixelForge) |
 | **⚽ CharltonFC** | A **data science and ML-powered analytics project** analyzing football player statistics using **Random Forest** and **K-Means** for performance scoring and visualization. Includes robust data cleaning, transformation, and metric generation pipelines. | [View Repo](https://github.com/smooth-glitch/charltonFC) |
 | **📚 Library Management UI** | Member dashboard with **Highcharts** catalogue-availability insights, a support-request form via **EmailJS** and a responsive layout. | [View Repo](https://github.com/smooth-glitch/Library-Management) |
+| **🏏 For Your Innings** | Website for custom English willow cricket bats made to order in Chennai. | [Live](https://fyi-bussiness.vercel.app) · [Repo](https://github.com/smooth-glitch/fyi-bussiness) |
 
 ---
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=smooth-glitch&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=smooth-glitch&theme=tokyonight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=smooth-glitch&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ### ✍️Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
